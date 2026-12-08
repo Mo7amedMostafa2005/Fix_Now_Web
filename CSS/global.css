@@ -1,0 +1,106 @@
+:root {
+  --primary: #2563eb;        /* اللون الأساسي للأزرار والتخصصات (أزرق واضح) */
+  --primary-dark: #1d4ed8;   /* درجة أغمق للأزرار عند الوقوف بالماوس */
+  --header-bg: #0f172a;      /* لون شريط الهيدر العلوي (كحلي غامق زي الصورة) */
+  --accent: #f59e0b;         /* لون مميز لاسم الموقع Fix Now */
+  --bg: #f8fafc;             /* لون خلفية الصفحة الأساسي */
+  --surface: #ffffff;        /* لون خلفية الكروت والفوتر */
+  --text: #0f172a;           /* لون النص الأساسي */
+  --muted: #64748b;          /* لون النصوص الثانوية */
+  --border: #e2e8f0;         /* لون الحدود الخفيفة */
+  --radius: 8px;             /* استدارة الحواف */
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+.container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+
+.navbar {
+  background-color: var(--header-bg);
+  color: #ffffff;
+}
+
+.nav-inner {
+  width: 100%;                   
+  padding: 0 24px;
+  display: flex;                   
+  align-items: center;            
+  justify-content: space-between; 
+  height: 70px;
+}
+
+
+.logo {
+  font-size: 1.65rem;
+  font-weight: bold;
+  color: var(--accent);
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 0.95rem;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: var(--radius);
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #ffffff !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+
+.footer {
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 20px 0;
+  margin-top: 60px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}

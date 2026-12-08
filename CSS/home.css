@@ -1,0 +1,80 @@
+.hero {
+  padding: 64px 0 24px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.3rem;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 580px;
+  margin: 0 auto 24px;
+}
+
+.section {
+  padding: 28px 0 40px;
+}
+
+.section-title {
+  font-size: 1.45rem;
+  margin-bottom: 20px;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.tech-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  min-height: 310px;        
+  display: flex;
+  flex-direction: column;   
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.tech-card:hover {
+  border-color: var(--primary);
+}
+
+.tech-img-box {
+  width: 100%;
+  height: 200px;
+  background-color: #e2e8f0; 
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.tech-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     
+  display: block;
+}
+
+.tech-specialty {
+  color: var(--primary);
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.tech-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.tech-meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: auto;        
+}
