@@ -25,7 +25,7 @@ function renderTechnicians() {
     card.addEventListener("click", function () {
       localStorage.setItem("selectedTechnicianId", tech.id);
 
-      window.location.href = "technicians.html";
+      window.location.href = "tech.page";
     });
 
     techGrid.appendChild(card);

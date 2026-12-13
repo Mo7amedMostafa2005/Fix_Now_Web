@@ -5,7 +5,8 @@ const techniciansData = [
     name: "Walter white",
     specialty: "Electrical & Home Repair",
     rating: "4.9",
-    experience: "5 years experience"
+    experience: "5 years experience",
+    page: "walterwhite.html"
   },
   {
     id: 2,
@@ -13,7 +14,8 @@ const techniciansData = [
     name: "Adel shakal",
     specialty: "Plumbing & Water Leaks",
     rating: "4.8",
-    experience: "4 years experience"
+    experience: "4 years experience",
+    page: "adelshakl.html"
   },
   {
     id: 3,
@@ -21,6 +23,7 @@ const techniciansData = [
     name: "Soprano",
     specialty: "AC & Cooling Systems",
     rating: "4.7",
-    experience: "6 years experience"
+    experience: "6 years experience", 
+    page: "soprano.html"
   }
 ];
