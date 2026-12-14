@@ -1,0 +1,174 @@
+
+.Allpage {
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+.booking-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 7px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  gap: 35px;
+  padding: 30px;
+}
+
+.tech-info {
+  flex: 1;
+  border-right: 1px solid #e2e8f0;
+  padding-right: 30px;
+}
+
+.tech-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+
+.category {
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.tech-info h2 {
+  font-size: 24px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.rating {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.bio {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap:8px;
+}
+
+.badge {
+  background-color: #f1f5f9;
+  color: #334155;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.booking-form-box {
+  flex: 1;
+}
+
+.booking-form-box h3 {
+  font-size: 20px;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #2563eb;
+}
+
+.btn-confirm {
+  width: 100%;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 13px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.btn-confirm:hover {
+  background-color: #1d4ed8;
+}
+
+.success-box {
+  margin-top: 18px;
+  padding: 14px 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #2563eb;
+  color: #0f172a;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.review-spot-btn {
+  display: block;
+  width: fit-content;
+  margin: 45px auto ; 
+  margin-bottom: 20px;
+  padding: 12px 36px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.review-spot-btn:hover {
+  background-color: #1d4ed8;
+}
+
